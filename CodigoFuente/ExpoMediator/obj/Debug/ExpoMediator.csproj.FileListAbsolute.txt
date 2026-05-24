@@ -1,0 +1,7 @@
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\bin\Debug\ExpoMediator.exe.config
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\bin\Debug\ExpoMediator.exe
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\bin\Debug\ExpoMediator.pdb
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\obj\Debug\ExpoMediator.csproj.AssemblyReference.cache
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\obj\Debug\ExpoMediator.csproj.CoreCompileInputs.cache
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\obj\Debug\ExpoMediator.exe
+C:\Users\kevin\source\repos\ExpoMediator\ExpoMediator\obj\Debug\ExpoMediator.pdb
